@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Cano</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Restaurante Cano</a>
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Restaurante Cano</h1>
+            <p class="hero-subtitle">[Eslogan del restaurante - pendiente]</p>
+            <a href="#menu" class="btn btn-primary">Ver Menú</a>
+            <a href="#contacto" class="btn btn-secondary">Reservar Mesa</a>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="section about">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="placeholder-image">[Imagen del restaurante]</div>
+                </div>
+                <div class="about-text">
+                    <h3>[Título sobre nosotros]</h3>
+                    <p>[Descripción del restaurante - historia, filosofía, etc. Pendiente de texto]</p>
+                    <p>[Más información sobre el restaurante]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <div class="menu-categories">
+                <button class="menu-tab active" data-category="entrantes">Entrantes</button>
+                <button class="menu-tab" data-category="principales">Principales</button>
+                <button class="menu-tab" data-category="postres">Postres</button>
+                <button class="menu-tab" data-category="bebidas">Bebidas</button>
+            </div>
+            <div class="menu-items">
+                <!-- Los platos se añadirán aquí -->
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <h4>[Nombre del plato]</h4>
+                        <p>[Descripción del plato]</p>
+                    </div>
+                    <span class="menu-item-price">[Precio]€</span>
+                </div>
+                <!-- Más platos pendientes -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="section gallery">
+        <div class="container">
+            <h2 class="section-title">Galería</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><div class="placeholder-image">[Foto 1]</div></div>
+                <div class="gallery-item"><div class="placeholder-image">[Foto 2]</div></div>
+                <div class="gallery-item"><div class="placeholder-image">[Foto 3]</div></div>
+                <div class="gallery-item"><div class="placeholder-image">[Foto 4]</div></div>
+                <div class="gallery-item"><div class="placeholder-image">[Foto 5]</div></div>
+                <div class="gallery-item"><div class="placeholder-image">[Foto 6]</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>📍 Dirección</h4>
+                        <p>[Dirección del restaurante]</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📞 Teléfono</h4>
+                        <p>[Número de teléfono]</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>🕐 Horario</h4>
+                        <p>[Horario de apertura]</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>✉️ Email</h4>
+                        <p>[Email de contacto]</p>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="placeholder-image">[Mapa de Google Maps]</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Restaurante Cano. Todos los derechos reservados.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">[FB]</a>
+                    <a href="#" aria-label="Instagram">[IG]</a>
+                    <a href="#" aria-label="Twitter">[TW]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
